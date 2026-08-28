@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: f02e14c1a48fd39408f9993d80698ef4
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Animations/Walking/WalkForward_NtrlFaceFwd.fbx
+  uploadId: 27903
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable:
@@ -502,7 +509,7 @@ ModelImporter:
     - serializedVersion: 16
       name: WalkForward_NtrlFaceFwd
       takeName: _1_a_U1_M_P_WalkForward_NtrlFaceFwd__Fb_p0_No_0_PJ_3
-      internalID: 0
+      internalID: 7400000
       firstFrame: 0
       lastFrame: 391
       wrapMode: 0
@@ -514,7 +521,7 @@ ModelImporter:
       loopTime: 0
       loopBlend: 0
       loopBlendOrientation: 0
-      loopBlendPositionY: 0
+      loopBlendPositionY: 1
       loopBlendPositionXZ: 0
       keepOriginalOrientation: 0
       keepOriginalPositionY: 1
@@ -1328,10 +1335,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 5330
-  packageName: Raw Mocap data for Mecanim
-  packageVersion: 1.1
-  assetPath: Assets/Raw Mocap Data/Animations/Walking/WalkForward_NtrlFaceFwd.fbx
-  uploadId: 27903

@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 59c1349e9ddcd83489dbf1165594e07a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Animations/Idle/SmallStep_IdleToIdle.fbx
+  uploadId: 27903
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable:
@@ -516,10 +523,10 @@ ModelImporter:
       hasAdditiveReferencePose: 0
       loopTime: 0
       loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
-      loopBlendPositionXZ: 0
-      keepOriginalOrientation: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 1
       keepOriginalPositionY: 1
       keepOriginalPositionXZ: 0
       heightFromFeet: 0
@@ -545,8 +552,8 @@ ModelImporter:
       hasAdditiveReferencePose: 0
       loopTime: 0
       loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
       loopBlendPositionXZ: 0
       keepOriginalOrientation: 0
       keepOriginalPositionY: 1
@@ -1360,10 +1367,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 5330
-  packageName: Raw Mocap data for Mecanim
-  packageVersion: 1.1
-  assetPath: Assets/Raw Mocap Data/Animations/Idle/SmallStep_IdleToIdle.fbx
-  uploadId: 27903

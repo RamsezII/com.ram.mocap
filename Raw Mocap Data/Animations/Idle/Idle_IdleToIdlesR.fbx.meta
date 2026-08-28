@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 523b513ba30ffa94e8a8d6cdcd4ab517
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Animations/Idle/Idle_IdleToIdlesR.fbx
+  uploadId: 27903
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable:
@@ -513,8 +520,8 @@ ModelImporter:
       hasAdditiveReferencePose: 0
       loopTime: 0
       loopBlend: 0
-      loopBlendOrientation: 0
-      loopBlendPositionY: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
       loopBlendPositionXZ: 0
       keepOriginalOrientation: 0
       keepOriginalPositionY: 1
@@ -527,7 +534,7 @@ ModelImporter:
       transformMask: []
       maskType: 3
       maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 0
+      additiveReferencePoseFrame: 75
     isReadable: 1
   meshes:
     lODScreenPercentages: []
@@ -1328,10 +1335,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 5330
-  packageName: Raw Mocap data for Mecanim
-  packageVersion: 1.1
-  assetPath: Assets/Raw Mocap Data/Animations/Idle/Idle_IdleToIdlesR.fbx
-  uploadId: 27903

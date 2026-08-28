@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: cdc684828be63b345893bf74cbc0a0dc
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Animations/Strafing/Strafe_90HipsLeftRightTransitionFaceFwd.fbx
+  uploadId: 27903
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable:
@@ -514,7 +521,7 @@ ModelImporter:
     - serializedVersion: 16
       name: Strafe_90HipsLeftRightTransitionFaceFwd
       takeName: _47_a_U1_M_P_Strafe_90HipsLeftRightTransitionFaceFwd__Fb_p90_No_0_2
-      internalID: 0
+      internalID: 7400000
       firstFrame: 97
       lastFrame: 513
       wrapMode: 0
@@ -526,7 +533,7 @@ ModelImporter:
       loopTime: 0
       loopBlend: 0
       loopBlendOrientation: 0
-      loopBlendPositionY: 0
+      loopBlendPositionY: 1
       loopBlendPositionXZ: 0
       keepOriginalOrientation: 0
       keepOriginalPositionY: 1
@@ -1340,10 +1347,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 5330
-  packageName: Raw Mocap data for Mecanim
-  packageVersion: 1.1
-  assetPath: Assets/Raw Mocap Data/Animations/Strafing/Strafe_90HipsLeftRightTransitionFaceFwd.fbx
-  uploadId: 27903

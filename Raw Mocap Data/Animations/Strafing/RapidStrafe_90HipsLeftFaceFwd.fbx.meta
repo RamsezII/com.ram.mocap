@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: c04461985e1f0874bbe66a7714f6ce44
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Animations/Strafing/RapidStrafe_90HipsLeftFaceFwd.fbx
+  uploadId: 27903
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable:
@@ -514,7 +521,7 @@ ModelImporter:
     - serializedVersion: 16
       name: RapidStrafe_90HipsLeftFaceFwd
       takeName: _60_a_U1_M_P_RapidStrafe_90HipsLeftFaceFwd__Fb_p90_No_0_PJ_5
-      internalID: 0
+      internalID: 7400000
       firstFrame: 68
       lastFrame: 500
       wrapMode: 0
@@ -526,7 +533,7 @@ ModelImporter:
       loopTime: 0
       loopBlend: 0
       loopBlendOrientation: 0
-      loopBlendPositionY: 0
+      loopBlendPositionY: 1
       loopBlendPositionXZ: 0
       keepOriginalOrientation: 0
       keepOriginalPositionY: 1
@@ -1340,10 +1347,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 5330
-  packageName: Raw Mocap data for Mecanim
-  packageVersion: 1.1
-  assetPath: Assets/Raw Mocap Data/Animations/Strafing/RapidStrafe_90HipsLeftFaceFwd.fbx
-  uploadId: 27903
