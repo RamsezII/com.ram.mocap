@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 565ef40c6d397a64297b41867f2ea97a
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Animations/_CompleteAnimationList.txt
+  uploadId: 27903

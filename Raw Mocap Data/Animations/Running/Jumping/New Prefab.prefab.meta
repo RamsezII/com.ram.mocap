@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 27186d7b69541ca4196e5bc715e0a45c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Animations/Running/Jumping/New Prefab.prefab
+  uploadId: 27903

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b7ea6aee242ed8349816e5ad85f181a8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 5330
+  packageName: Raw Mocap data for Mecanim
+  packageVersion: 1.1
+  assetPath: Assets/Raw Mocap Data/Materials/DefaultAvatar-face.mat
+  uploadId: 27903
